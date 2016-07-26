@@ -5,7 +5,9 @@ This is for the development version.
 * Python 3.3 - 3.6
 * Kotoba XML Parser (kotoba 3.1)
 
-*Note: PyPy3 support is coming up soon.*
+#### Notes:
+* PyPy3 support is coming up soon.
+* Imagination 1.30+ still supports Python 2.7.
 
 ## Installation
 
@@ -28,8 +30,6 @@ root_dir/
   containers.xml
   main.py
 ```
-
-
 
 `containers.xml`, which is the configuration of the framework, looks like this:
 
@@ -57,7 +57,7 @@ Let's create `app/util.py`:
 
 ```python
 class Calculator(object):
-    def add(self, a:int, b:int):
+    def add(self, a:int, b:int) -> int:
         return a + b
 ```
 
