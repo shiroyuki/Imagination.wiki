@@ -7,7 +7,7 @@ This is for the development version.
 
 #### Notes:
 * PyPy3 support is coming up soon.
-* Imagination 1.30+ still supports Python 2.7.
+* Imagination 2 drops the support for Python 2.7 for good. If you need it, Imagination 1.30+ still supports Python 2.7.
 
 ## Installation
 
