@@ -5,9 +5,12 @@ This is for the development version.
 * Python 3.3 - 3.6
 * Kotoba XML Parser (kotoba 3.1)
 
-#### Notes:
-* PyPy3 support is coming up soon.
-* Imagination 2 drops the support for Python 2.7 for good. If you need it, Imagination 1.30+ still supports Python 2.7.
+## Highlight in Version 2
+
+* Enhancement: Simplify and streamline the setup.
+* Bug: Address possible infinite recursion caused by proxy entities ([Issue #24](https://github.com/shiroyuki/Imagination/issues/24)).
+* Backward Incompatibility: **Imagination 2 drops the support for Python 2.7 for good.** If you need it, Imagination 1.30+ still supports Python 2.7.
+* Enhancement: PyPy3 support is coming up soon in this major release.
 
 ## Installation
 
