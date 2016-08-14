@@ -2,7 +2,7 @@ This is for the development version.
 
 ## Prerequisite
 
-* Python 3.3 - 3.6
+* Python 3.4 - 3.6
 * Kotoba XML Parser (kotoba 3.1)
 
 ## Highlight in Version 2
