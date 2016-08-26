@@ -1,3 +1,7 @@
+| Source |
+| --- |
+| https://github.com/shiroyuki/Imagination/blob/master/imagination.dtd |
+
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE imagination [
